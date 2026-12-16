@@ -12,7 +12,7 @@
     "@testing-library/user-event": "^14.6.1",
     "d3-request": "^1.0.6",
     "deck.gl": "^9.2.5",
-    "glob": "^13.0.0",
+    "glob": "^14.0.9",
     "lodash": "^4.17.21",
     "mapbox-gl": "^3.17.0",
     "react": "^19.2.3",
@@ -49,5 +49,8 @@
   },
   "devDependencies": {
     "tailwindcss": "^4.1.18"
+  },
+  "overrides": {
+    "fflate": "^0.7.5"
   }
 }
